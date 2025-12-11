@@ -1,0 +1,53 @@
+.similar-card {
+  /* border: 1px solid red; */
+  max-width: 300px;
+  background-color: #272727;
+  border-radius: 10px;
+  padding: 1rem;
+}
+.similar-logo {
+  width: 45px;
+}
+.similar-title {
+  color: #f1f5f9;
+  font-size: 20px;
+  font-family: 'Roboto';
+  margin-bottom: 12px;
+}
+.job-description-title-similar {
+  color: #f1f5f9;
+  font-size: 22px;
+  font-weight: 600;
+  font-family: 'Roboto';
+  margin-top: 1rem;
+  /* margin-bottom: 1rem; */
+}
+.job-description-similar {
+  color: #f1f5f9;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: 'Roboto';
+  line-height: 26px;
+  margin-top: 11px;
+}
+.jobs-location-container-similar {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.job-flex {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+@media (max-width: 767px) {
+  .similar-card {
+    padding: 15px;
+  }
+
+  .similar-title {
+    font-size: 18px;
+  }
+}

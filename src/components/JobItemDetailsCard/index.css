@@ -1,0 +1,228 @@
+.jobs-card-details {
+  background-color: #121212;
+  min-height: 100vh;
+  background-size: cover;
+  width: 100%;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* justify-content: center; */
+}
+
+.jobs-cards-container {
+  background-color: #272727;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 1100px;
+}
+.jobs-company-logo {
+  width: 80px;
+}
+.jobs-company-logo-container {
+  /* border: 1px solid red; */
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.jobs-rating-container {
+  align-items: center;
+  display: flex;
+  /* border: 1px solid green; */
+  gap: 14px;
+}
+.jobs-company-title {
+  color: #f1f5f9;
+  font-size: 25px;
+  font-family: 'Roboto';
+  margin-bottom: 12px;
+}
+.jobs-company-rating {
+  color: #f1f5f9;
+  font-size: 18px;
+  font-family: 'Roboto';
+}
+.jobs-company-location-container {
+  /* border: 1px solid red; */
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.job-location-title {
+  font-size: 16px;
+  font-family: 'Roboto';
+  color: #f1f5f9;
+}
+
+.job-location-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.job-package {
+  color: #f1f5f9;
+  font-size: 20px;
+  font-weight: bold;
+  font-family: 'Roboto';
+}
+
+.jobs-left-section {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+.job-description-title {
+  color: #f1f5f9;
+  font-size: 22px;
+  font-weight: 800;
+  font-family: 'Roboto';
+  /* margin-bottom: 1rem; */
+}
+.job-description-data {
+  color: #f1f5f9;
+  font-size: 17px;
+  font-weight: 400;
+  font-family: 'Roboto';
+  line-height: 30px;
+}
+.visit-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 3rem 0;
+}
+.visit-button-container {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  text-decoration: none;
+  color: #4f46e5;
+  font-weight: 600;
+}
+.job-description-title-skill {
+  color: #f1f5f9;
+  font-size: 22px;
+  font-weight: 800;
+  font-family: 'Roboto';
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+.job-skill-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 2 columns */
+  gap: 1.5rem 2rem; /* row-gap column-gap */
+  max-width: 900px; /* optional */
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.skill-img {
+  width: 55px;
+  height: 55px;
+}
+.skill-name {
+  color: #f1f5f9;
+  font-size: 17px;
+  font-family: 'Roboto';
+  font-weight: bold;
+}
+.job-description-title-life {
+  color: #f1f5f9;
+  font-size: 22px;
+  font-weight: 800;
+  font-family: 'Roboto';
+  margin-top: 4rem;
+  margin-bottom: 2rem;
+}
+.life-at-container {
+  display: flex;
+  gap: 2rem;
+}
+.life-at-company-description {
+  font-size: 17px;
+  line-height: 30px;
+  color: #f1f5f9;
+  font-family: 'Roboto';
+}
+.similar-jobs-header {
+  color: #f1f5f9;
+  font-size: 27px;
+  font-family: 'Roboto';
+  margin-top: 1.2rem;
+  margin-bottom: 1.5rem;
+  /* align-self: flex-start; */
+}
+.card {
+  max-width: 1100px;
+  /* border: 1px solid red; */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  margin: 0 auto;
+  width: 100%;
+}
+.similar-container {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+@media (max-width: 767px) {
+  .job-details-container {
+    padding: 15px;
+  }
+
+  .job-header-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .job-extra-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .visit-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .job-skill-list {
+    grid-template-columns: 1fr;
+  }
+
+  .life-at-container {
+    flex-direction: column;
+  }
+
+  .similar-container {
+    grid-template-columns: 1fr;
+  }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .job-skill-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .similar-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .life-at-img {
+    width: 100%;
+  }
+}

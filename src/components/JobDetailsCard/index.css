@@ -1,0 +1,131 @@
+.company-logo {
+  width: 70px;
+}
+.company-title {
+  color: #f1f5f9;
+  font-size: 23px;
+  font-family: 'Roboto';
+  margin-bottom: 12px;
+}
+.company-rating {
+  color: #f1f5f9;
+  font-size: 15px;
+  font-family: 'Roboto';
+}
+.rating-container {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+.company-logo-container {
+  /* border: 1px solid green; */
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  /* flex-direction: column; */
+}
+.star-icon {
+  color: #fbbf24;
+}
+
+.salary {
+  font-size: 18px;
+  font-weight: bold;
+  font-family: 'Roboto';
+  color: #f1f5f9;
+}
+.package-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 12px;
+}
+.left-section {
+  display: flex;
+  gap: 20px;
+}
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+.line {
+  border: none;
+  height: 3px;
+  width: 100%;
+  background-color: #b6c5ff;
+  margin: 20px 0;
+  opacity: 0.7;
+}
+
+.company-description {
+  font-size: 18px;
+  font-weight: bold;
+  font-family: 'roboto';
+  color: #f1f5f9;
+  margin-bottom: 12px;
+}
+.job-description {
+  font-size: 15px;
+  font-weight: 500;
+  font-family: 'Roboto';
+  color: #f1f5f9;
+}
+.job-card {
+  background-color: #272727;
+  width: 400px;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  width: 100%;
+  cursor: pointer;
+}
+.link {
+  text-decoration: none;
+}
+
+@media screen and (max-width: 320px) {
+  .job-card {
+    max-width: 370px;
+    padding: 14px;
+  }
+  .company-logo {
+    width: 40px;
+  }
+  .company-title {
+    font-size: 19px;
+    margin-bottom: 10px;
+  }
+  .star-icon,
+  .location-icon,
+  .case-fill-icon {
+    width: 20px;
+    height: 20px;
+  }
+  .company-rating {
+    font-size: 14px;
+  }
+  .company-rating {
+    font-size: 14px;
+  }
+  .info-item {
+    gap: 7px;
+  }
+  .salary {
+    font-size: 15px;
+  }
+  .company-description {
+    font-size: 15px;
+  }
+  .job-description {
+    font-size: 12px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .job-card {
+    width: 100%;
+    margin-left: 1rem;
+  }
+}

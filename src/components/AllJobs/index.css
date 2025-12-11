@@ -1,0 +1,126 @@
+.all-jobs-container {
+  background-color: #121212;
+  min-height: 100vh;
+  background-size: cover;
+  display: flex;
+  padding: 30px;
+  flex-direction: column;
+}
+.profile-container {
+  /* border: 2px solid green; */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background-size: cover;
+  padding: 20px;
+  border-radius: 20px;
+  width: 100%;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  min-height: 200px;
+}
+.profile-name {
+  color: #4f46e5;
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 10px;
+  font-family: 'Roboto';
+}
+
+.profile-bio {
+  color: #475569;
+  font-size: 15px;
+  margin-top: 8px;
+  font-family: 'Roboto';
+}
+.profile-container img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+.jobs-list-container {
+  /* border: 1px solid green; */
+  max-width: 900px;
+}
+.jobs {
+  list-style: none;
+}
+
+.no-jobs-container,
+.failure-container {
+  /* border: 1px solid red; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 900px;
+}
+.no-jobs-img,
+.failure-view-img {
+  /* max-width: 400px; */
+  width: 100%;
+}
+.no-jobs-header,
+.failure-header {
+  color: #f1f5f9;
+  font-size: 23px;
+  font-weight: 600;
+  font-family: 'Roboto';
+  margin-bottom: 15px;
+}
+.no-jobs-description,
+.failure-description {
+  color: #f1f5f9;
+  font-size: 17px;
+  font-family: 'Roboto';
+}
+.loader-container {
+  display: flex;
+  justify-content: center;
+}
+.profile-failure-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .all-jobs-container {
+    flex-direction: row;
+    justify-content: space-evenly;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .all-jobs-container {
+    padding: 15px;
+    width: auto;
+  }
+  .profile-container {
+    min-height: 130px;
+
+    padding: 14px;
+  }
+  .profile-container img {
+    height: 40px;
+    width: 40px;
+  }
+  .profile-name {
+    font-size: 15px;
+    margin-top: 8px;
+  }
+  .profile-bio {
+    font-size: 10px;
+    margin-top: 8px;
+  }
+  .no-jobs-container {
+    max-width: 800px;
+  }
+  .no-jobs-header {
+    font-size: 19px;
+    font-weight: 500;
+    margin-bottom: 13px;
+  }
+  .no-jobs-description {
+    color: 15px;
+  }
+}
